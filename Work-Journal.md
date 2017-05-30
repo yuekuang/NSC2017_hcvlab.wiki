@@ -7,9 +7,9 @@ Welcome to the NSC2017_hcvlab wiki!
 ## 05/30/2017
 Goal of the week:
 for this week, we will write a report about what we have already done last week (three bullet points) and continue to explore what are some significant correlations among variables in the data set. 
-1. Finding siginificant trends among different demographical features through chi square test
-2.Exploring the data through Tableau (the ultimate format will be a "story" including multiple sheets)
-3. Writing Report
+1.（DONE)Finding siginificant trends among different demographical features through chi square test
+2.(DONE)Exploring the data through Tableau (the ultimate format will be a "story" including multiple sheets)
+3.(STILL IN PROGRESS)Writing Report
 
 Today, I spent most of time working on this project with Lucy. Through Chi-square analysis, we were able to discover some noticeable correlation between demographical features. We made visualization for each (approximately 10) of the significant relationships we have found on tableau.
 For example, for people who don't speak English at home, they are much more likely to live in Northampton comparing to other places. Also, there is an increasing trend of people coming to the center each month. The number of people coming peaked at the end of the month. If the survival center hoped to reduce number of people coming in rush hours, it will be probably be good to have people coming on different days in a month. 
