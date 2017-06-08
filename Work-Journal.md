@@ -1,6 +1,8 @@
 Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
 
+## 06/08/2017
+After completing my 800 rows in Mental Health project, I took sometime to take a look at the survival center data. By separating different ID into those without food stamps and with food stamps, I recounted number of people who come everyday. For people who do have food stamps, there is an obvious trend that more of them tend to come at the end of month. However, for people who don't have foodstamps, the number of people coming everyday generally don't have much fluctuations. This result validated what we suspected earlier.
 
 ##05/31/2017
 Today we finished the report. In the report, we summarized three main points.First, to explore the relationship between rain and how many people are coming, we need more data. Second, there are many interesting correlation between demographical factors. Third, more people tend to come at the end of the month, so if the survival center want to have less people coming together, it can definitely try to figure out why people tend to come later in the month.
