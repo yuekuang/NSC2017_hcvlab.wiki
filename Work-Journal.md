@@ -1,6 +1,12 @@
 Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
 
+## 06/19/2017
+I spent a few days creating the timeline in d3. Learning d3 was fun.
+After talking to Jordan, we decided to build a more interactive version of timeline. Rather than showing times, we will have it showing duration. 
+Lucy and I went on tableau and built a tornado chart with intake time as the middle line, time duration from arrival time to intake time on the left, and time duration from intake time to checkout time on the right. 
+We discovered that for people who arrive before the opening time, there is an advantage spend less time from intake to checkout. 
+
 ## 06/08/2017
 After completing my 800 rows in Mental Health project, I took sometime to take a look at the survival center data. By separating different ID into those without food stamps and with food stamps, I recounted number of people who come everyday. For people who do have food stamps, there is an obvious trend that more of them tend to come at the end of month. However, for people who don't have foodstamps, the number of people coming everyday generally don't have much fluctuations. This result validated what we suspected earlier.
 
