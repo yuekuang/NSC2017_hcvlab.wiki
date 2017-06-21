@@ -1,7 +1,11 @@
 Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
+## 06/21/2017
+I showed the interesting trend that I discovered yesterday to Jordan. We decided to make it a more readable graph for people who worked at the survival center. 
+This afternoon we also discussed about the streaming data project. Jordan suggested we can do an experiment to track the eye movement of people when they look at streaming data. And we can also work on this year's vast challenge. 
+The data of challenge one in vast challenge provide us information about the map of a park in the formatof image and data of what car and when did it pass by sensors in the park. To show cars moving in the park, we need to know the distance between each sensors. 
 
-## 06/19/2017
+## 06/20/2017
 I spent a few days creating the timeline in d3. Learning d3 was fun.
 After talking to Jordan, we decided to build a more interactive version of timeline. Rather than showing times, we will have it showing duration. 
 Lucy and I went on tableau and built a tornado chart with intake time as the middle line, time duration from arrival time to intake time on the left, and time duration from intake time to checkout time on the right. 
