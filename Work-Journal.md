@@ -1,5 +1,11 @@
 Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
+## 06/29/2017 
+## 06/28/2017
+* Made poster for the survival center
+* wrote programs to get the number of people present in every minutes. 
+
+
 ## 06/21/2017
 I showed the interesting trend that I discovered yesterday to Jordan. We decided to make it a more readable graph for people who worked at the survival center. 
 This afternoon we also discussed about the streaming data project. Jordan suggested we can do an experiment to track the eye movement of people when they look at streaming data. And we can also work on this year's vast challenge. 
