@@ -2,8 +2,8 @@ Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
 ## 06/29/2017 
 ## 06/28/2017
-* Made poster for the survival center
-* wrote programs to get the number of people present in every minutes. 
+* Made poster for the survival center: I tried to use clocks in different colors to represent time duration (each clock icon represents 10 min). However, this can be confusing to some people. Jordan suggested us to use more text to describe what is happening. 
+* wrote programs to get the number of people present in every minutes: we want to show how many people are in the survival center at different time in a day. Our hypothesis is there will be more people when the center has just openned. If our hypothesis is correct, it would more reasonable telling people to come later in a day.
 
 
 ## 06/21/2017
