@@ -2,8 +2,10 @@ Welcome to the NSC2017_hcvlab wiki!
 # Welcome to the NSC2017_hcvlab wiki!
 
 ## 07/05/2017 
-* Finished the poster 
+
 * Wrote a program with Jiyoung to find out the average waiting time and average time used to get food of people in the survival at certain minutes. 
+* Created bar graphs to compare avg waiting time and num of people at the center. We discovered that time to get food is relatively constant for people coming at different times, even though num of people waiting varies. It is possible that people working in the center accelerate their speed when there is more people in the line to get food.
+* Finished the poster 
 
 ## 06/30/2017
 Jiyoung wrote the program to calculate number of people in the center  ( waiting/gettingfood) on MWF/TTH.
